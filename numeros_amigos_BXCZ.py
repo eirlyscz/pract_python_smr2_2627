@@ -16,7 +16,7 @@ def amigos(a, b):
 numeros_amigos = []
 
 for a in range(1, 1000001):
-    for b in range(a, 1000001):
+    for b in range(a + 1, 1000001):
         if amigos(a, b):
             numeros_amigos.append((a, b))
 
