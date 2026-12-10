@@ -13,11 +13,11 @@ def amigos(a, b):
         return False
 
 
-parejas_amigas = []
+numeros_amigos = []
 
 for a in range(1, 1000001):
     for b in range(a + 1, 1000001):
         if amigos(a, b):
-            parejas_amigas.append((a, b))
+            numeros_amigos.append((a, b))
 
-print(parejas_amigas)
+print(numeros_amigos)
